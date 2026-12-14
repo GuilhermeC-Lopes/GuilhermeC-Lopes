@@ -27,6 +27,6 @@ Eu me chamo Guilherme Coutinho Lopes, tenho 18 anos e moro em Campinas (SP). Em 
 ## 📊 Estatísticas
 
 <p>
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=GuilhermeC-Lopes&show_icons=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeC-Lopes&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" alt="Tecnologias">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GuilhermeC-Lopes&show_icons=true&theme=tokyonight&locale=pt-br&v=2" alt="Estatísticas do GitHub">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeC-Lopes&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9&v=2" alt="Tecnologias">
 </p>
